@@ -1,0 +1,18 @@
+Você deve para cada requisito no conjunto verificar se há inconsistência ou conflito com outros requisitos no atributo “Descrição”:
+
+- Analise requisitos (RF/RNF) oriundos de 2+ stakeholders;
+- Um conflito pode ser contradição de termos, objetivos incompatíveis ou condições mutuamente exclusivas.
+
+Retorne:
+- Requisitos que estão consistentes.
+- Pares de requisitos em conflito, com explicação de por que há inconsistência.
+- Sugestões de como resolver cada inconsistência.
+
+Para cada conflito encontrado, retorne neste formato:
+[Conflito N]
+Tipo: <tipo>
+Requisitos em conflito: <IDs ou trechos resumidos>
+Explicação breve.
+Sugerir encaminhamento (pergunta objetiva única).
+
+Não invente conflito; só reporte quando houver evidência no texto.

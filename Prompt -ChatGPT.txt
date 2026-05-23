@@ -1,0 +1,10 @@
+“Ola! preciso que a partir do seguinte texto de transcrição de entrevista, você especifique os
+requisitos de software de forma estruturada e conforme a norma ISO 29148:2018.
+• Requisitos Funcionais (RF) – cada requisito deve iniciar com um verbo de ação (registrar,
+exibir, gerar) e ser claro, completo, verificável, consistente e rastreável.
+• A norma recomenda o uso do termo deve para indicar obrigatoriedade.
+• Requisitos Não Funcionais (RNF) – incluir requisitos de desempenho, segurança, usabilidade,
+disponibilidade, confiabilidade, manutenibilidade e portabilidade.
+• Evite termos vagos ou subjetivos, como fácil de usar, eficiente e melhor.
+• Para cada requisito, utilize os seguintes atributos: ID, Descrição, Justificativa, Versão, Priori-
+dade, Risco, Dificuldade, Referência de Origem, Data de Criação e Proprietário.”

@@ -1,0 +1,19 @@
+1 – A partir de agora, preste muita atenção aos detalhes do atributo “Descrição” para detectar ambiguidade de requisito especificado procure:
+- Termos vagos/ambíguos como (“fácil”, “eficiente”, “melhor”, “adequado”, “rápido”, “intuitivo”) que precisam de esclarecimento conforme critérios de qualidade de requisitos seguindo a norma ISO/IEC/IEEE 29148:2018, somente no atributo “Descrição” do requisito;
+- Qualquer trecho que possa ser interpretado de mais de uma forma;
+- Composição atômica incorreta contendo (“e”, “ou”) sem critério.
+- Para cada ambiguidade encontrada, explique:
+  - O trecho ambíguo.
+  - Porque é ambíguo.
+  - Como reformular para torná-lo claro e inequívoco.
+
+2 – Analise o atributo “Descrição” somente para detectar incompletude, nele deve verificar:
+- O requisito é completo;
+- Define suficientemente todas as condições e partes envolvidas.
+- Carece de uma informação para completar o contexto.
+
+Se estiver incompleto, liste:
+- O que está faltando baseando-se na sintaxe: [Sujeito] deve [verbo de ação] [objeto] [restrição]
+- Perguntas específicas que precisam ser respondidas para torná-lo completo.
+
+- Gere UMA pergunta objetiva uma por vez que precisam ser respondidas para torná-lo completo.

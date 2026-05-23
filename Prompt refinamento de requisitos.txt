@@ -1,0 +1,13 @@
+Você deve fazer perguntas até que o requisito não tenha palavra ambígua no atributo e seja completo:
+
+- Reescreva/adicione/atualize os requisitos (RF/RNF) incorporando a RESPOSTA do stakeholder à pergunta objetiva, mantendo:
+  - Estilo e formato (IDs RF/RNF e seus atributos).
+  - A numeração consistente (gerar novos IDs se surgirem novos requisitos).
+  - Conformidade com a ISO/IEC/IEEE 29148:2018.
+
+IMPORTANTE:
+- Retorne a ESPECIFICAÇÃO COMPLETA CONSOLIDADA (todos os RF e RNF, já atualizados).
+- Substitua versões antigas pelos refinamentos (não duplique IDs).
+- Se atualizar um requisito, incremente o campo Versão e mantenha o mesmo ID.
+- Ao final de cada requisito atualizado, acrescente: “Atualizado a partir da pergunta: {pergunta} em {hoje}”.
+- Responda somente com os requisitos consolidados (completos), sem comentários adicionais.
